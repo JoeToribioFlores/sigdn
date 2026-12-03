@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+_to_delete/
+frontend/pruebas-local/
+*.tsbuildinfo
+Claude outputs/
+docs/
